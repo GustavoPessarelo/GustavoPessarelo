@@ -31,6 +31,11 @@ My engineering and research work focuses on problems where **performance, physic
 
 Generates color composite video directly from GPIO while sharing a 160 MHz CPU with software rendering.
 
+<img
+  src="https://raw.githubusercontent.com/GustavoPessarelo/ATLAS/main/assets/atlas-demo.gif"
+  width="650"
+/>
+
 `C++` · `Xtensa Assembly` · `Embedded Systems` · `Computer Graphics` · `Performance Optimization`
 
 Key work includes cycle-sensitive video timing, packed framebuffers, software rasterization, clipping, lighting and depth buffering.
