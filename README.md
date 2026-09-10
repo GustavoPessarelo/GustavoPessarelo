@@ -48,7 +48,7 @@ GPU-oriented simulation project focused on **parallel algorithms and performance
 
 <div align="center"]
   <img
-    src="https://raw.githubusercontent.com/GustavoPessarelo/gpu_cuda-particle-simulation/tree/gpu_colision/docs/particle_demo.gif"
+    src="https://raw.githubusercontent.com/GustavoPessarelo/gpu_cuda-particle-simulation/gpu_colision/docs/particle_demo.gif"
     width="550"
   />
 </div>
