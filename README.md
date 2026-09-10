@@ -2,248 +2,94 @@
 
 # Gustavo Pessarelo
 
-### Applied AI · Scientific Computing · GPU & Parallel Computing · Embedded Systems
+### Applied AI · Scientific Computing · High-Performance & Embedded Systems
 
-**Building intelligent and high-performance systems — from agentic AI and machine learning to GPU simulation and graphics on constrained hardware.**
+**Data Scientist @ Itaú Unibanco · MSc Mechanical Engineering @ UFABC**
+
+Building intelligent and high-performance systems across **AI, GPU computing, scientific simulation and constrained hardware**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Pessarelo-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/gustavopessarelo/)
-[![GitHub](https://img.shields.io/badge/GitHub-GustavoPessarelo-181717?style=flat-square\&logo=github\&logoColor=white)](https://github.com/GustavoPessarelo)
 [![Email](https://img.shields.io/badge/Email-gustavo.pessarelo%40gmail.com-EA4335?style=flat-square\&logo=gmail\&logoColor=white)](mailto:gustavo.pessarelo@gmail.com)
 
 </div>
 
 ---
 
-## About me
+## About
 
-I am a **Data Scientist and Aerospace Engineer** working at the intersection of artificial intelligence, scientific computing and high-performance systems.
+I work on **AI and machine learning systems in large-scale financial and regulated environments**, with experience in anomaly detection, distributed data processing, GenAI and multi-agent architectures.
 
-Professionally, I develop **AI and machine learning systems for large-scale financial and regulated environments**, working with anomaly detection, behavioral modeling, distributed data processing, GenAI and multi-agent architectures.
-
-In parallel, my engineering and research work explores problems where **software performance, physics and computational constraints matter**: GPU-accelerated simulation, aerospace propulsion, embedded systems, numerical modeling and low-level graphics.
-
-I am particularly interested in systems where better algorithms are not enough — **architecture, memory, latency and hardware utilization also determine what is possible.**
+My engineering and research work focuses on problems where **performance, physical modeling and computational constraints matter** — from CUDA-accelerated simulation and aerospace propulsion to embedded graphics and low-level optimization.
 
 ---
 
-## What I build
+## Featured Engineering
 
-| Area                     | Current focus                                                                               |
-| ------------------------ | ------------------------------------------------------------------------------------------- |
-| **Applied AI**           | Agentic AI, multi-agent systems, LLMs, RAG, NLP and intelligent automation                  |
-| **Machine Learning**     | Anomaly detection, behavioral modeling, predictive modeling and scientific ML               |
-| **GPU Computing**        | CUDA, Monte Carlo simulation, parallel algorithms and performance optimization              |
-| **Scientific Computing** | Numerical simulation, complex systems, physical modeling and optimization                   |
-| **Embedded Systems**     | Low-level graphics, microcontrollers, real-time constraints and hardware/software co-design |
-| **Aerospace**            | Propulsion, combustion, CFD, GNC, telemetry and multidisciplinary systems                   |
+### [ATLAS](https://github.com/GustavoPessarelo/ATLAS)
 
----
+**ESP8266 graphics engine and experimental microconsole.**
 
-# Featured Engineering
+Generates color composite video directly from GPIO while sharing a 160 MHz CPU with software rendering.
 
-## ATLAS
+`C++` · `Xtensa Assembly` · `Embedded Systems` · `Computer Graphics` · `Performance Optimization`
 
-> **Graphics on a microcontroller, from geometry to the video signal.**
-
-[ATLAS](https://github.com/GustavoPessarelo/ATLAS) is an experimental graphics engine and microconsole built around the **ESP8266**.
-
-The current system generates color composite video directly from GPIO while sharing the same 160 MHz CPU with rendering workloads.
-
-Some of the engineering challenges include:
-
-* color composite video generation
-* cycle-sensitive video timing
-* Xtensa assembly scanline generation
-* packed 4-bit framebuffer
-* cooperative rendering during video blanking
-* software rasterization
-* clipping and culling
-* flat lighting
-* optional 8-bit depth buffering
-* extremely constrained RAM and CPU budgets
-
-```text
-        Game / Scene
-             │
-             ▼
-      Software Renderer
-             │
-             ▼
-      Packed Framebuffer
-             │
-             ▼
-   Scan Program Compilation
-             │
-             ▼
-    Xtensa Assembly Scanout
-             │
-             ▼
-        GPIO Resistor DAC
-             │
-             ▼
-      Composite Video
-```
-
-**Stack:** C++ · Xtensa Assembly · ESP8266 · PlatformIO · Computer Graphics · Embedded Systems
-
-→ **[Explore ATLAS](https://github.com/GustavoPessarelo/ATLAS)**
+Key work includes cycle-sensitive video timing, packed framebuffers, software rasterization, clipping, lighting and depth buffering.
 
 ---
 
-## CUDA Particle Simulation
+### [CUDA Particle Simulation](https://github.com/GustavoPessarelo/gpu_cuda-particle-simulation)
 
-A GPU-oriented particle simulation project designed to explore **parallel computation, collision processing and GPU performance engineering**.
+GPU-oriented simulation project focused on **parallel algorithms and performance engineering**.
 
-Rather than treating CUDA only as an acceleration layer, the project explores how algorithms need to be redesigned around GPU execution characteristics.
+`CUDA C++` · `GPU Computing` · `Parallel Algorithms` · `Memory Optimization` · `Benchmarking`
 
-Topics include:
-
-* CPU vs GPU execution
-* CUDA kernels
-* thread and block organization
-* memory-access patterns
-* parallel collision processing
-* spatial acceleration
-* benchmarking
-* scalability analysis
-
-**Stack:** CUDA C++ · C++ · GPU Computing · Parallel Algorithms · Performance Engineering
-
-→ **[View repository](https://github.com/GustavoPessarelo/gpu_cuda-particle-simulation)**
+Explores CPU vs GPU execution, CUDA kernel design, memory-access patterns, spatial acceleration and scalable collision processing.
 
 ---
 
-# Research
+## Research
 
-### GPU-Accelerated Electrical Percolation Simulation
+### GPU-Accelerated Electrical Percolation
 
-Computational modeling of electrical percolation in polymer composites containing graphene and carbon nanotubes.
+Monte Carlo and graph-based simulation of conductive networks in polymer composites containing graphene and carbon nanotubes.
 
-The work combines:
+`CUDA` · `C++` · `Monte Carlo` · `Graph Algorithms` · `Scientific Computing`
 
-`Monte Carlo simulation` · `Graph algorithms` · `Spatial partitioning` · `Numerical methods` · `CUDA` · `Parallel computing`
-
-The simulation models conductive-network formation considering filler concentration, geometry, spatial distribution, contact resistance and quantum tunneling effects.
-
-The project received an **Honorable Mention at the UFABC Scientific Initiation Congress**.
-
----
+**Honorable Mention — UFABC Scientific Initiation Congress**
 
 ### Machine Learning for Aerospace Propulsion
 
-My MSc research in Mechanical Engineering investigates the use of **machine learning for complex chemically reactive systems**, with emphasis on combustion and hypergolic propulsion.
+MSc research applying machine learning to **combustion and chemically reactive systems**, including hypergolic propulsion and ignition-delay modeling.
 
-Research interests include:
-
-* ignition delay prediction
-* green hypergolic propellants
-* combustion modeling
-* surrogate modeling
-* gradient boosting
-* neural networks
-* simulation-driven ML
-* multidisciplinary optimization
+`Machine Learning` · `Combustion` · `Propulsion` · `Optimization` · `Scientific ML`
 
 ---
 
-## Technical stack
+## Core Stack
 
-<details>
-<summary><b>AI & Machine Learning</b></summary>
-<br>
+**AI & Data**
+Python · PyTorch · scikit-learn · XGBoost · SQL · PySpark · AWS · LLMs · RAG · Multi-Agent Systems
 
-Python · PyTorch · scikit-learn · XGBoost · Statistical Modeling · Anomaly Detection · Unsupervised Learning · NLP · Computer Vision · LLMs · RAG · Multi-Agent Systems
+**Performance & Systems**
+C++ · CUDA C++ · Parallel Computing · Assembly · Embedded Systems · Profiling · Memory Optimization
 
-</details>
-
-<details>
-<summary><b>Data & Production Systems</b></summary>
-<br>
-
-SQL · PySpark · AWS · S3 · Glue · Athena · Redshift · APIs · Data Pipelines · MLOps · CI/CD · Distributed Processing
-
-</details>
-
-<details>
-<summary><b>Performance & Systems</b></summary>
-<br>
-
-C++ · CUDA C++ · GPU Computing · Parallel Algorithms · Memory Optimization · Profiling · Low-Level Programming · Assembly · Embedded Systems
-
-</details>
-
-<details>
-<summary><b>Engineering & Simulation</b></summary>
-<br>
-
-Numerical Methods · Monte Carlo · CFD · ANSYS Fluent · Aerospace Propulsion · Combustion · GNC · Telemetry · Optimization · Complex Systems
-
-</details>
+**Engineering**
+Numerical Methods · Monte Carlo · CFD · Propulsion · Combustion · GNC · Telemetry · Complex Systems
 
 ---
 
-## Current engineering directions
+## What I like working on
 
-```text
-Applied AI
-├── Agentic architectures
-├── Anomaly & risk modeling
-├── Large-scale unstructured data
-└── Production AI systems
-
-Scientific Computing
-├── Physical-system modeling
-├── Monte Carlo methods
-├── Machine learning for simulation
-└── Aerospace propulsion
-
-High-Performance Computing
-├── CUDA
-├── Parallel algorithms
-├── Memory optimization
-└── GPU benchmarking
-
-Low-Level Systems
-├── Embedded C++
-├── Assembly
-├── Graphics pipelines
-└── Hardware-constrained optimization
-```
-
----
-
-## Engineering principles
-
-I tend to be most interested in problems with at least one hard constraint:
+Problems constrained by:
 
 **latency · memory · compute · scale · physical behavior · reliability**
 
-My approach usually combines:
-
-**model the system → measure it → find the bottleneck → redesign → benchmark → iterate**
-
----
-
-## Currently exploring
-
-* High-performance GPU simulation
-* Efficient inference and AI systems
-* Agentic architectures for complex analytical workflows
-* Software rendering on constrained hardware
-* Embedded and low-latency systems
-* Machine learning for combustion and propulsion
-* Aerospace telemetry and guidance systems
+> Model the system → measure the bottleneck → redesign → benchmark → iterate.
 
 ---
 
 <div align="center">
 
-### Interested in
-
-**Applied AI · ML Engineering · Scientific Computing · GPU Computing · Aerospace Software · Performance Engineering**
-
-<br>
-
-*"Understand the system. Measure the bottleneck. Then optimize what actually matters."*
+**Applied AI · ML Engineering · GPU Computing · Scientific Computing · Aerospace Software · Performance Engineering**
 
 </div>
