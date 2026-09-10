@@ -46,9 +46,9 @@ Key work includes cycle-sensitive video timing, packed framebuffers, software ra
 
 GPU-oriented simulation project focused on **parallel algorithms and performance engineering**.
 
-<div align="center">
+<div align="center"]
   <img
-    src="https://raw.githubusercontent.com/GustavoPessarelo/gpu_cuda-particle-simulation/docs/particle_demo.gif"
+    src="https://raw.githubusercontent.com/GustavoPessarelo/gpu_cuda-particle-simulation/tree/gpu_colision/docs/particle_demo.gif"
     width="550"
   />
 </div>
