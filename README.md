@@ -46,6 +46,13 @@ Key work includes cycle-sensitive video timing, packed framebuffers, software ra
 
 GPU-oriented simulation project focused on **parallel algorithms and performance engineering**.
 
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/GustavoPessarelo/gpu_cuda-particle-simulation/gpu_colision/assets/particle-simulation.gif"
+    width="550"
+  />
+</div>
+
 `CUDA C++` · `GPU Computing` · `Parallel Algorithms` · `Memory Optimization` · `Benchmarking`
 
 Explores CPU vs GPU execution, CUDA kernel design, memory-access patterns, spatial acceleration and scalable collision processing.
