@@ -29,70 +29,13 @@ My engineering and research interests: **AI inference, high-performance computin
 
 **Local experimentation platform for multi-agent LLM architectures, inference runtimes and computational resource optimization.**
 
-```mermaid
-flowchart TD
-    REQ[Inference Request] --> GW[OpenAI-Compatible Gateway]
-
-    GW --> PT
-    GW --> VL[vLLM]
-    GW --> TRT[TensorRT-LLM<br/>PyTorch Executor]
-
-    subgraph CUSTOM["Custom PyTorch Inference Runtime"]
-        PT[Request Processing]
-
-        PT --> REG
-
-        subgraph HOST["Host Memory"]
-            REG[Persistent Model Registry]
-            REG --> Q[BF16 / INT8 / INT4 / NF4 / Mixed]
-        end
-
-        Q --> MEM[Memory Admission and Placement]
-
-        MEM --> SCH[Resource Scheduler]
-
-        SCH --> POL["On-demand / LRU / LFU<br/>Cost-aware / Graph-aware"]
-
-        POL --> TRANS
-        POL --> KV
-
-        subgraph CUDA["CUDA Transfer Engine"]
-            TRANS[Pinned Host Memory]
-            TRANS --> ASYNC[Asynchronous CUDA Streams]
-            ASYNC --> PACK[Packed Weight Transfers]
-            PACK --> DB[Double Buffering]
-        end
-
-        subgraph CACHE["Persistent KV Cache"]
-            KV[Prefix Matching]
-            KV --> RES[CPU / GPU Cache Residency]
-            RES --> REST[Cache Restoration and Eviction]
-        end
-
-        DB --> EXEC[Transformer Execution]
-        REST --> EXEC
-
-        EXEC --> DEC[Prefill and Decode]
-    end
-
-    VL --> NATIVE[Independent Native Runtime Management]
-    TRT --> NATIVE
-
-    DEC --> GPU
-    NATIVE --> GPU
-
-    GPU["NVIDIA RTX 5070 — 12 GB GDDR7"]
-
-    classDef runtime fill:#17365D,stroke:#3974c5,color:#fff
-    classDef memory fill:#40335E,stroke:#8268b5,color:#fff
-    classDef cuda fill:#62451C,stroke:#be8439,color:#fff
-    classDef hardware fill:#294600,stroke:#76b900,color:#fff
-
-    class PT,REG,Q,EXEC,DEC runtime
-    class MEM,SCH,POL,KV,RES,REST memory
-    class TRANS,ASYNC,PACK,DB cuda
-    class GPU hardware
-```
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/GustavoPessarelo/local-multi-agent-llm/main/docs/figures/inference_architecture.svg"
+    width="750"
+    alt="LLM Inference Runtime Architecture"
+  />
+</div>
 
 <img
   src="https://raw.githubusercontent.com/GustavoPessarelo/local-multi-agent-llm/main/docs/figures/02_quantization_decode.svg"
