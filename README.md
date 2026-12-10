@@ -35,13 +35,13 @@ My engineering and research interests: **AI inference, high-performance computin
     width="750"
     alt="LLM Inference Runtime Architecture"
   />
-</div>
+
 
 <img
   src="https://raw.githubusercontent.com/GustavoPessarelo/local-multi-agent-llm/main/docs/figures/02_quantization_decode.svg"
   width="750"
 />
-
+</div>
 - Integration with PyTorch, vLLM and NVIDIA TensorRT-LLM.
 - Configurable agents and models, hierarchical task delegation, conditional routing, persistent memory and stateful workflows.
 - Dynamic CPU/GPU model residency, on-demand model loading and multiple numerical precisions and quantization strategies.
