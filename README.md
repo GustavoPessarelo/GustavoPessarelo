@@ -19,7 +19,7 @@ Building high-performance systems across **LLM inference, GPU computing, scienti
 
 I work on **AI and machine learning systems in large-scale financial and regulated environments**, with experience in anomaly detection, distributed data processing, generative AI and multi-agent architectures.
 
-My engineering and research interests lie at the intersection of **AI inference, high-performance computing and scientific computing**. I focus on measuring and optimizing the behavior of systems under latency, memory and computational constraints — from LLM serving and CUDA-accelerated simulation to aerospace propulsion and embedded graphics.
+My engineering and research interests: **AI inference, high-performance computing and scientific computing**. I focus on measuring and optimizing the behavior of systems under latency, memory and computational constraints.
 
 ---
 
@@ -52,8 +52,6 @@ Results are specific to the tested hardware, model, precision and workload; they
 **Current work:** systematic evaluation of output quality, task success and tool-calling reliability. Planned extensions include resource-aware scheduling and heterogeneous multi-GPU and multi-node inference, with experiments in tensor and pipeline parallelism.
 
 `Python` · `PyTorch` · `vLLM` · `TensorRT-LLM` · `LLM Inference` · `Quantization` · `Multi-Agent Systems` · `Performance Benchmarking`
-
-Developed in collaboration with **Vitor Ribas**, who contributed substantially to the architecture and backend/frontend implementation.
 
 ---
 
@@ -128,8 +126,6 @@ Numerical Methods · Monte Carlo · CFD · Propulsion · Combustion · GNC · Te
 Problems constrained by:
 
 **latency · memory · compute · scale · physical behavior · reliability**
-
-> Model the system → measure the bottleneck → redesign → benchmark → iterate.
 
 ---
 
