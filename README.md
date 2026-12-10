@@ -2,14 +2,14 @@
 
 # Gustavo Pessarelo
 
-### Applied AI · Scientific Computing · High-Performance & Embedded Systems
+### AI Inference Engineering · GPU Computing · Scientific & Embedded Systems
 
 **Data Scientist @ Itaú Unibanco · MSc Mechanical Engineering @ UFABC**
 
-Building intelligent and high-performance systems across **AI, GPU computing, scientific simulation and constrained hardware**.
+Building high-performance systems across **LLM inference, GPU computing, scientific simulation and constrained hardware**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Pessarelo-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/gustavopessarelo/)
-[![Email](https://img.shields.io/badge/Email-gustavo.pessarelo%40gmail.com-EA4335?style=flat-square\&logo=gmail\&logoColor=white)](mailto:gustavo.pessarelo@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Pessarelo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavopessarelo/)
+[![Email](https://img.shields.io/badge/Email-gustavo.pessarelo%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gustavo.pessarelo@gmail.com)
 
 </div>
 
@@ -17,13 +17,45 @@ Building intelligent and high-performance systems across **AI, GPU computing, sc
 
 ## About
 
-I work on **AI and machine learning systems in large-scale financial and regulated environments**, with experience in anomaly detection, distributed data processing, GenAI and multi-agent architectures.
+I work on **AI and machine learning systems in large-scale financial and regulated environments**, with experience in anomaly detection, distributed data processing, generative AI and multi-agent architectures.
 
-My engineering and research work focuses on problems where **performance, physical modeling and computational constraints matter** — from CUDA-accelerated simulation and aerospace propulsion to embedded graphics and low-level optimization.
+My engineering and research interests lie at the intersection of **AI inference, high-performance computing and scientific computing**. I focus on measuring and optimizing the behavior of systems under latency, memory and computational constraints — from LLM serving and CUDA-accelerated simulation to aerospace propulsion and embedded graphics.
 
 ---
 
 ## Featured Engineering
+
+### Local Multi-Agent LLM Framework & Inference Engineering Platform
+
+**Local experimentation platform for multi-agent LLM architectures, inference runtimes and computational resource optimization.**
+
+- Integration with PyTorch, vLLM and NVIDIA TensorRT-LLM.
+- Configurable agents and models, hierarchical task delegation, conditional routing, persistent memory and stateful workflows.
+- Dynamic CPU/GPU model residency, on-demand model loading and multiple numerical precisions and quantization strategies.
+- Tool execution, independent reviewers, context management and detailed execution tracing.
+- Benchmarking infrastructure for latency, throughput, concurrency and memory utilization.
+
+#### Inference benchmarks
+
+Qwen2.5-3B-Instruct · BF16 · Single NVIDIA RTX 5070 (12 GB)
+
+| Inference backend | Single request (tok/s) | 3 concurrent requests (aggregate tok/s) |
+| :--- | ---: | ---: |
+| Custom PyTorch baseline | 20.24 | 22.45 |
+| vLLM | 32.39 | 76.45 |
+| NVIDIA TensorRT-LLM | 84.12 | 230.55 |
+
+**10.27× higher aggregate concurrent throughput** with TensorRT-LLM relative to the custom PyTorch baseline under the tested workload.
+
+Results are specific to the tested hardware, model, precision and workload; they are not universal comparisons between inference engines.
+
+**Current work:** systematic evaluation of output quality, task success and tool-calling reliability. Planned extensions include resource-aware scheduling and heterogeneous multi-GPU and multi-node inference, with experiments in tensor and pipeline parallelism.
+
+`Python` · `PyTorch` · `vLLM` · `TensorRT-LLM` · `LLM Inference` · `Quantization` · `Multi-Agent Systems` · `Performance Benchmarking`
+
+Developed in collaboration with **Vitor Ribas**, who contributed substantially to the architecture and backend/frontend implementation.
+
+---
 
 ### [ATLAS](https://github.com/GustavoPessarelo/ATLAS)
 
@@ -51,7 +83,6 @@ GPU-oriented simulation project focused on **parallel algorithms and performance
   width="550"
 />
 
-
 `CUDA C++` · `GPU Computing` · `Parallel Algorithms` · `Memory Optimization` · `Benchmarking`
 
 Explores CPU vs GPU execution, CUDA kernel design, memory-access patterns, spatial acceleration and scalable collision processing.
@@ -78,8 +109,11 @@ MSc research applying machine learning to **combustion and chemically reactive s
 
 ## Core Stack
 
+**AI Inference & LLM Systems**
+PyTorch · vLLM · NVIDIA TensorRT-LLM · Model Quantization · LLM Serving · Multi-Agent Systems · RAG · Inference Benchmarking
+
 **AI & Data**
-Python · PyTorch · scikit-learn · XGBoost · SQL · PySpark · AWS · LLMs · RAG · Multi-Agent Systems
+Python · scikit-learn · XGBoost · SQL · PySpark · AWS · Machine Learning · Distributed Data Processing
 
 **Performance & Systems**
 C++ · CUDA C++ · Parallel Computing · Assembly · Embedded Systems · Profiling · Memory Optimization
@@ -101,6 +135,6 @@ Problems constrained by:
 
 <div align="center">
 
-**Applied AI · ML Engineering · GPU Computing · Scientific Computing · Aerospace Software · Performance Engineering**
+**AI Inference Engineering · HPC · GPU Computing · ML Engineering · Scientific Computing · Aerospace Software**
 
 </div>
