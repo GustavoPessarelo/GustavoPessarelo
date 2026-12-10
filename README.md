@@ -29,13 +29,13 @@ My engineering and research interests: **AI inference, high-performance computin
 
 **Local experimentation platform for multi-agent LLM architectures, inference runtimes and computational resource optimization.**
 
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/GustavoPessarelo/local-multi-agent-llm/main/docs/figures/inference_architecture.svg"
-    width="750"
-    alt="LLM Inference Runtime Architecture"
-  />
-</div>
+
+<img
+  src="https://raw.githubusercontent.com/GustavoPessarelo/local-multi-agent-llm/main/docs/figures/inference_architecture.svg"
+  width="750"
+  alt="LLM Inference Runtime Architecture"
+/>
+
 
 - Custom PyTorch inference runtime with persistent CPU weight residency and GPU memory management.
 - Memory-aware model placement, eviction and graph-aware prefetching.
@@ -59,12 +59,12 @@ My engineering and research interests: **AI inference, high-performance computin
 All results were obtained on a single NVIDIA RTX 5070 (12 GB),
 AMD Ryzen 9 7950X and 64 GB DDR5 RAM.
 
-<div align="center">
+
 <img
   src="https://raw.githubusercontent.com/GustavoPessarelo/local-multi-agent-llm/main/docs/figures/02_quantization_decode.svg"
   width="750"
 />
-</div>
+
 #### Inference benchmarks
 
 Qwen2.5-3B-Instruct · BF16 · Single NVIDIA RTX 5070 (12 GB)
