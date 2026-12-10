@@ -25,7 +25,7 @@ My engineering and research interests: **AI inference, high-performance computin
 
 ## Featured Engineering
 
-### Local Multi-Agent LLM Framework & Inference Engineering Platform
+### [Local Inference Engineering Platform](https://github.com/GustavoPessarelo/local-multi-agent-llm)
 
 **Local experimentation platform for multi-agent LLM architectures, inference runtimes and computational resource optimization.**
 
@@ -35,19 +35,36 @@ My engineering and research interests: **AI inference, high-performance computin
     width="750"
     alt="LLM Inference Runtime Architecture"
   />
+</div>
 
+- Custom PyTorch inference runtime with persistent CPU weight residency and GPU memory management.
+- Memory-aware model placement, eviction and graph-aware prefetching.
+- Asynchronous CUDA transfers, pinned memory, packed weight transfers and double buffering.
+- BF16, INT8, INT4, NF4 and mixed-precision execution.
+- Persistent prefix KV caching with CPU/GPU residency.
+- Unified OpenAI-compatible gateway integrating PyTorch, vLLM and TensorRT-LLM.
+- Recursive multi-agent orchestration, persistent memory, structured tool execution and execution tracing.
 
+#### Custom Inference Runtime Optimizations
+
+| Optimization | Baseline | Optimized | Improvement |
+| :--- | ---: | ---: | ---: |
+| Model weight memory (Qwen 7B) | 14.19 GiB | 4.51 GiB | **68.2% reduction** |
+| Decode latency (Qwen 7B) | 783.6 ms/token | 34.6 ms/token | **22.6× speedup** |
+| Mixed-model replay | 20.52 s | 9.05 s | **2.27× speedup** |
+| Exposed CUDA transfer wait | 13.47 s | 11.42 s | **15.3% reduction** |
+| Model residency (LRU) | 26.08 s | 23.05 s | **11.6% reduction** |
+| TTFT — 32K context (KV reuse) | 6,223 ms | 2,591 ms | **58.4% reduction** |
+
+All results were obtained on a single NVIDIA RTX 5070 (12 GB),
+AMD Ryzen 9 7950X and 64 GB DDR5 RAM.
+
+<div align="center">
 <img
   src="https://raw.githubusercontent.com/GustavoPessarelo/local-multi-agent-llm/main/docs/figures/02_quantization_decode.svg"
   width="750"
 />
 </div>
-- Integration with PyTorch, vLLM and NVIDIA TensorRT-LLM.
-- Configurable agents and models, hierarchical task delegation, conditional routing, persistent memory and stateful workflows.
-- Dynamic CPU/GPU model residency, on-demand model loading and multiple numerical precisions and quantization strategies.
-- Tool execution, independent reviewers, context management and detailed execution tracing.
-- Benchmarking infrastructure for latency, throughput, concurrency and memory utilization.
-
 #### Inference benchmarks
 
 Qwen2.5-3B-Instruct · BF16 · Single NVIDIA RTX 5070 (12 GB)
@@ -59,8 +76,6 @@ Qwen2.5-3B-Instruct · BF16 · Single NVIDIA RTX 5070 (12 GB)
 | NVIDIA TensorRT-LLM | 84.12 | 230.55 |
 
 **10.27× higher aggregate concurrent throughput** with TensorRT-LLM relative to the custom PyTorch baseline under the tested workload.
-
-Results are specific to the tested hardware, model, precision and workload; they are not universal comparisons between inference engines.
 
 **Current work:** systematic evaluation of output quality, task success and tool-calling reliability. Planned extensions include resource-aware scheduling and heterogeneous multi-GPU and multi-node inference, with experiments in tensor and pipeline parallelism.
 
